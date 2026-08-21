@@ -1,0 +1,12 @@
+{
+  "id": 3,
+  "name": "Putri Salju",
+  "category": "Kue Kering",
+  "price": 80000,
+  "stock": 30,
+  "flavor": "Kacang",
+  "weight": "500 gram",
+  "ingredients": "Tepung, mentega, gula, telur, dan kacang mete",
+  "description": "Kue kering lembut dengan taburan gula halus dan rasa kacang yang gurih.",
+  "additionalInfo": "Cocok untuk hampers dan hidangan hari raya."
+}
