@@ -1,7 +1,7 @@
 import React, { Component } from 'react';
-import logo from './logo.svg';
+import logo from './Label_Ciao.png';
 import './App.css';
-import Customers from './Customers'
+import Products from './Products'
 import { BrowserRouter as Router, Switch, Route, Redirect} from 'react-router-dom';
 
 
@@ -12,18 +12,28 @@ class App extends Component {
 
       <Router basename={process.env.PUBLIC_URL}>
         <div className="App">
-        <header className="App-header">
-          <img src={logo} className="App-logo" alt="logo" />
-          <h1 className="App-title">Simple React App</h1>
-        </header>
+
+          <header className="App-header">
+            <img src={logo} className="App-logo" alt="logo" />
+            <h1 className="App-title">Ciao Cookies</h1>
+          </header>
+
           <Switch>
-                <Route exact path= "/" render={() => (
-                  <Redirect to="/customerlist"/>
-                )}/>
-                 <Route exact path='/customerlist' component={Customers} />
+
+            <Route exact path="/" render={() => (
+              <Redirect to="/productlist"/>
+            )}/>
+
+            <Route
+              exact
+              path="/productlist"
+              component={Products}
+            />
+
           </Switch>
-      </div>
-    </Router>
+
+        </div>
+      </Router>
     );
   }
 }

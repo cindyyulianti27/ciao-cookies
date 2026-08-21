@@ -1,0 +1,12 @@
+{
+  "id": 2,
+  "name": "Kastengel",
+  "category": "Kue Kering",
+  "price": 95000,
+  "stock": 20,
+  "flavor": "Keju",
+  "weight": "500 gram",
+  "ingredients": "Tepung, mentega, telur, dan keju edam",
+  "description": "Kue kering gurih dengan rasa keju yang kuat dan tekstur renyah.",
+  "additionalInfo": "Cocok untuk hampers dan hidangan hari raya."
+}

@@ -1,0 +1,12 @@
+{
+  "id": 1,
+  "name": "Nastar",
+  "category": "Kue Kering",
+  "price": 85000,
+  "stock": 25,
+  "flavor": "Nanas",
+  "weight": "500 gram",
+  "ingredients": "Tepung, mentega, gula, telur, dan selai nanas",
+  "description": "Kue kering dengan tekstur lembut dan isian selai nanas.",
+  "additionalInfo": "Cocok untuk hampers dan hidangan hari raya."
+}

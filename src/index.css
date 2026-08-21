@@ -1,5 +1,19 @@
-body {
+@import url('https://fonts.googleapis.com/css?family=Poppins:300,400,500,600,700');
+
+html,
+body,
+#root {
   margin: 0;
   padding: 0;
-  font-family: sans-serif;
+  min-height: 100%;
+  background-color: #fffaf5;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+}
+
+.App {
+  min-height: 100vh;
+  background-color: #fffaf5;
 }
